@@ -1,0 +1,16 @@
+{
+  "name": "token_secret",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "token.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@solana/web3.js": "^1.98.2",
+    "bs58": "^6.0.0"
+  }
+}
